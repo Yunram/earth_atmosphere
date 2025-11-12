@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: earth-atmosphere-tests
+Version: 0.1.0
+Summary: Selenium-based UI tests verifying oxygen concentration information about Earth's atmosphere.
+Author: Automated Agent
+Requires-Python: >=3.11
+Requires-Dist: pytest>=8.0.0
+Requires-Dist: selenium>=4.22.0
+Requires-Dist: webdriver-manager>=4.0.2

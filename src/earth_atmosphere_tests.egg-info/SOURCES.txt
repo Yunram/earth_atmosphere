@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/earth_atmosphere_tests.egg-info/PKG-INFO
+src/earth_atmosphere_tests.egg-info/SOURCES.txt
+src/earth_atmosphere_tests.egg-info/dependency_links.txt
+src/earth_atmosphere_tests.egg-info/requires.txt
+src/earth_atmosphere_tests.egg-info/top_level.txt
+tests/test_earth_atmosphere.py
